@@ -1,0 +1,6 @@
+{
+  "name": "MediTrack — Hospital Management System",
+  "description": "Database-driven Hospital Management System with role-based dashboards for administrators, doctors, and patients, backed by MongoDB Atlas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
